@@ -1,0 +1,3 @@
+node_modules
+# Google Cloud Service Account Keys (MUST be ignored)
+src/config/serviceAccountKey.json
